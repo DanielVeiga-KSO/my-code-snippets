@@ -1,0 +1,6410 @@
+{
+  "data": [
+    {
+      "id": "704df448-a590-51ce-b7af-908ed0e193a7",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /buildertemplate",
+        "operation": "servlet.request",
+        "path": "/buildertemplate",
+        "resource_hash": "a49567ece02bce23",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "8841c458-1c73-547b-bdec-52f4516ffabe",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /categories",
+        "operation": "servlet.request",
+        "path": "/categories",
+        "resource_hash": "7b0f091524dca9a8",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "8ba2cc9d-4228-5e83-9076-042a018a30fa",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /health",
+        "operation": "servlet.request",
+        "path": "/health",
+        "resource_hash": "29b4fb26dc503948",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "3de822d4-ba04-523a-b314-875aee7a597a",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /info",
+        "operation": "servlet.request",
+        "path": "/info",
+        "resource_hash": "348ed72d56ab8c77",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "2b11f599-d20a-5b9c-a671-735c5fa93385",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /sizes",
+        "operation": "servlet.request",
+        "path": "/sizes",
+        "resource_hash": "5d9e4f241f06af1f",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "399cf218-c823-57bc-8fe3-ffccd2da5310",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /buildertemplate",
+        "operation": "servlet.request",
+        "path": "/buildertemplate",
+        "resource_hash": "69a14a81e0609bc0",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "90d5d49e-9e1e-547a-ad93-c17a45b45b3f",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /contentMaps",
+        "operation": "servlet.request",
+        "path": "/contentMaps",
+        "resource_hash": "dd836c6dd231e715",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "a6605b8b-9f55-5d0f-9515-b053c0b0fcf2",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /geo",
+        "operation": "servlet.request",
+        "path": "/geo",
+        "resource_hash": "4dc5a66f7f06c955",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "cb0d0c02-2f81-52d2-855f-3a7996be4591",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /all/document",
+        "operation": "servlet.request",
+        "path": "/all/document",
+        "resource_hash": "ebb1ac39ff5e3f1e",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "be729a7d-3456-5565-aa29-5170b3beefd5",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /buildertemplate/thumbnail-timeframe",
+        "operation": "servlet.request",
+        "path": "/buildertemplate/thumbnail-timeframe",
+        "resource_hash": "bd174201b63583b0",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "676aa757-a98f-5716-8b90-347987668b5d",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /buildertemplate/{templateId}",
+        "operation": "servlet.request",
+        "path": "/buildertemplate/{templateId}",
+        "resource_hash": "6ba2cb11e9731e9f",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "4b36951d-b380-566f-bf44-ef8d66152d6a",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /console/tiles",
+        "operation": "servlet.request",
+        "path": "/console/tiles",
+        "resource_hash": "80a5919cbffe5ebd",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "83c558b7-e832-5b32-b645-c99f2febad22",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /contentMaps/validate",
+        "operation": "servlet.request",
+        "path": "/contentMaps/validate",
+        "resource_hash": "fca24bdda872dddd",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "f5a42f0f-0809-5fab-861f-a2dc722b4d76",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /contentMaps/{dcoDocumentId}",
+        "operation": "servlet.request",
+        "path": "/contentMaps/{dcoDocumentId}",
+        "resource_hash": "b75eb12979a82c18",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "46fa19d7-08cc-5543-add1-0b503027d70d",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /copychart/{dcoDocumentId}",
+        "operation": "servlet.request",
+        "path": "/copychart/{dcoDocumentId}",
+        "resource_hash": "de9b5a6136b42c3c",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "25be2212-d6d4-57f9-b3a7-561b2a25fde8",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /creativebuilder/fonts",
+        "operation": "servlet.request",
+        "path": "/creativebuilder/fonts",
+        "resource_hash": "5c355a5a2092ec15",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "787e235f-4130-5f16-b670-6abcaa9fca3a",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /creativebuilder/sizes",
+        "operation": "servlet.request",
+        "path": "/creativebuilder/sizes",
+        "resource_hash": "8fccac007e87721",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "2577c8c8-9ebb-5f58-8e45-c1643a398d77",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /creativebuilder/{dcoDocumentId}",
+        "operation": "servlet.request",
+        "path": "/creativebuilder/{dcoDocumentId}",
+        "resource_hash": "2d32269e7c63fd97",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "8fc5ac84-f4ad-5ebc-9892-65ec6d9ee32b",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /dcm/campaigns",
+        "operation": "servlet.request",
+        "path": "/dcm/campaigns",
+        "resource_hash": "f095dfdd9fcc518e",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "9532eef5-1eab-5c77-8d6c-98048806305a",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /dsp/clientHasMappings",
+        "operation": "servlet.request",
+        "path": "/dsp/clientHasMappings",
+        "resource_hash": "3f65bef8085a99b2",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "cc8dc7ba-6258-5967-bc58-ce02b54d5c38",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /facebook/adAccount",
+        "operation": "servlet.request",
+        "path": "/facebook/adAccount",
+        "resource_hash": "18265976d26f45ce",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "e4e8cbc5-dae7-55b8-95c7-fe57c11267fb",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /facebook/campaign",
+        "operation": "servlet.request",
+        "path": "/facebook/campaign",
+        "resource_hash": "ed4fca40dcca7b07",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "ebdcdbce-7827-5df3-ab07-51a2d12e2092",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /facebook/instagram-account",
+        "operation": "servlet.request",
+        "path": "/facebook/instagram-account",
+        "resource_hash": "f1a6e302afb7999d",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "cdd6d41b-b3b6-513f-96b1-ba82a3aeba31",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /facebook/pages",
+        "operation": "servlet.request",
+        "path": "/facebook/pages",
+        "resource_hash": "74ecaeeb7ea3df9c",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "b9cc01f4-76f4-5afd-b5f4-c27af465b315",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /general/comments",
+        "operation": "servlet.request",
+        "path": "/general/comments",
+        "resource_hash": "97f3a7542a5acf1a",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "11a889bc-33f8-5178-93cd-d1786baaca1c",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /public/general-comments",
+        "operation": "servlet.request",
+        "path": "/public/general-comments",
+        "resource_hash": "3bb9356cda7980e7",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "aafe26e8-a2f6-50c1-8ca1-8c48758d9f1e",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /v2/api-docs",
+        "operation": "servlet.request",
+        "path": "/v2/api-docs",
+        "resource_hash": "3778bebc182b20cf",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "4bf2128b-a2d2-508e-8e19-1934d0ca0997",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /buildertemplate/{templateId}",
+        "operation": "servlet.request",
+        "path": "/buildertemplate/{templateId}",
+        "resource_hash": "79bcdbcbc13ebc56",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "fcbef784-2985-5ef8-b19c-a60911412e15",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /console/tiles",
+        "operation": "servlet.request",
+        "path": "/console/tiles",
+        "resource_hash": "f7cdbb62f39f5546",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "18dfc4fa-a6ad-50aa-a089-2f189fe93c2d",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /contentMaps/clone",
+        "operation": "servlet.request",
+        "path": "/contentMaps/clone",
+        "resource_hash": "17836185404471b8",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "e122a984-234a-5d12-8747-2d4896349632",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /contentMaps/dictionary",
+        "operation": "servlet.request",
+        "path": "/contentMaps/dictionary",
+        "resource_hash": "3d50f83c866cb2c5",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "540f03c0-12c4-5935-afa3-afdf0c91c0e0",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /contentMaps/uploadDictionary",
+        "operation": "servlet.request",
+        "path": "/contentMaps/uploadDictionary",
+        "resource_hash": "eaf4cc68f7a792de",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "6fd2d8c2-e530-5515-b02a-d82a8779c4ca",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /copychart/{dcoDocumentId}",
+        "operation": "servlet.request",
+        "path": "/copychart/{dcoDocumentId}",
+        "resource_hash": "ccf9102e8aeef0b4",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "39d4dc9b-bd7f-52f6-8d78-bdcb2becb19c",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /custom/clone",
+        "operation": "servlet.request",
+        "path": "/custom/clone",
+        "resource_hash": "b842d89ba6f0e73d",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "61c34fa4-3da5-58ca-93d5-10db311f7a6f",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /custom/comments",
+        "operation": "servlet.request",
+        "path": "/custom/comments",
+        "resource_hash": "67546976bd20b0d7",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "eed3933a-2405-5c8c-806d-aceef82d5676",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /custom/contentmap",
+        "operation": "servlet.request",
+        "path": "/custom/contentmap",
+        "resource_hash": "230104a13f39457",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "28926038-61cd-590d-83b9-00917c8784d8",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /custom/document",
+        "operation": "servlet.request",
+        "path": "/custom/document",
+        "resource_hash": "2a8d5af8799089f1",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "3782f1a3-abd7-576d-b07e-61143319bbb6",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /default/comments",
+        "operation": "servlet.request",
+        "path": "/default/comments",
+        "resource_hash": "27771f42d38e3db4",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "38f998a4-22e2-5f40-a5c6-deb914d82369",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /general/comments",
+        "operation": "servlet.request",
+        "path": "/general/comments",
+        "resource_hash": "d3038f49c92d41be",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "e76a185f-9b6f-57da-a384-d97cb2a79f6d",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /geo/info",
+        "operation": "servlet.request",
+        "path": "/geo/info",
+        "resource_hash": "8c32e0c6ea5dfb23",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "33f0d767-24dc-59bc-a0a2-2f916fb9376e",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /masterfeed/{documentId}",
+        "operation": "servlet.request",
+        "path": "/masterfeed/{documentId}",
+        "resource_hash": "e2e54be5d5b2ef92",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "d1fde4c7-22a4-5d66-b616-2116e24c2ebc",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /placement/listFromCampaign",
+        "operation": "servlet.request",
+        "path": "/placement/listFromCampaign",
+        "resource_hash": "cf8c912408af36b3",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "c109b226-3527-540d-a45c-5303adbcda09",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /placement/listFromFile",
+        "operation": "servlet.request",
+        "path": "/placement/listFromFile",
+        "resource_hash": "7cf9f3024b33ae15",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "efd270d6-5d37-557d-867f-25834b226844",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /placement/parseFile",
+        "operation": "servlet.request",
+        "path": "/placement/parseFile",
+        "resource_hash": "12cfdfcebca2945f",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "ba304fc0-8456-5a4b-8146-cad99680426c",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /placement/{dcoDocumentId}",
+        "operation": "servlet.request",
+        "path": "/placement/{dcoDocumentId}",
+        "resource_hash": "5b4a970b5830be9c",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "763d7a13-e6bf-5da5-925d-992d1ba88718",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /public/general-comments",
+        "operation": "servlet.request",
+        "path": "/public/general-comments",
+        "resource_hash": "48d40dd3eefea9e6",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "9180d92b-ed17-5fa6-a7f2-33527905ec68",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /socialmedia/clone",
+        "operation": "servlet.request",
+        "path": "/socialmedia/clone",
+        "resource_hash": "32c6669a0157010e",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "3aba36cb-ff72-588e-8cad-37e89159237e",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /socialmedia/comments",
+        "operation": "servlet.request",
+        "path": "/socialmedia/comments",
+        "resource_hash": "23c2bd0854ba788c",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "2055a282-43e7-5e7d-9c65-b2a57689cb41",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /socialmedia/document",
+        "operation": "servlet.request",
+        "path": "/socialmedia/document",
+        "resource_hash": "544eca64b5742dbd",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "1d32fb57-8fba-58c0-85f0-7e1c82d04be6",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "PUT",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "PUT /buildertemplate/{templateId}",
+        "operation": "servlet.request",
+        "path": "/buildertemplate/{templateId}",
+        "resource_hash": "44eb338f45b53d66",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "887a04bc-2f3c-5f3e-a5ba-de7faa114379",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "PUT",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "PUT /contentMaps/dictionary",
+        "operation": "servlet.request",
+        "path": "/contentMaps/dictionary",
+        "resource_hash": "9dee85f7922c6850",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "2ee24fda-97ef-5859-9ef2-fd22700ab02f",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "PUT",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "PUT /creativebuilder/{dcoDocumentId}",
+        "operation": "servlet.request",
+        "path": "/creativebuilder/{dcoDocumentId}",
+        "resource_hash": "a029ad9b8e3dca89",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "1f702041-a025-5ab7-8177-f2b50be244b1",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "PUT",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "PUT /custom/document",
+        "operation": "servlet.request",
+        "path": "/custom/document",
+        "resource_hash": "404cd656a31b612f",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "40ae7dfc-d984-5d0d-875d-6d5b00ad628c",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /contentMaps/dictionary/default",
+        "operation": "servlet.request",
+        "path": "/contentMaps/dictionary/default",
+        "resource_hash": "5cea2466702c8887",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "eb6cce50-8919-5ec7-90fd-974b7b69c699",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /contentMaps/export/template",
+        "operation": "servlet.request",
+        "path": "/contentMaps/export/template",
+        "resource_hash": "bcdbdb45b48471be",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "90c57884-e2ca-5aa3-85ab-0711018417a8",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /contentMaps/{dcoDocumentId}/dictionary",
+        "operation": "servlet.request",
+        "path": "/contentMaps/{dcoDocumentId}/dictionary",
+        "resource_hash": "2decd6c1ce4b9fa6",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "e1b76c43-864a-5f20-9cba-9666ad62df03",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /contentMaps/{dcoDocumentId}/status",
+        "operation": "servlet.request",
+        "path": "/contentMaps/{dcoDocumentId}/status",
+        "resource_hash": "5d700c9e5c4cf0e8",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "cc4640ef-5f08-5712-8b83-ac13828b7dea",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /creativebuilder/values/{documentId}",
+        "operation": "servlet.request",
+        "path": "/creativebuilder/values/{documentId}",
+        "resource_hash": "39fd303d0d43b62f",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "6f7f584e-de12-5c3a-937b-76d408746422",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /custom/contentmap/{customDocumentId}",
+        "operation": "servlet.request",
+        "path": "/custom/contentmap/{customDocumentId}",
+        "resource_hash": "5e5079b32444b322",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "8117fdfe-d23d-5715-8f76-0b541ae44d80",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /custom/copychart/{customDocumentId}",
+        "operation": "servlet.request",
+        "path": "/custom/copychart/{customDocumentId}",
+        "resource_hash": "ec3f8efcb33a071e",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "d0ecd01d-7e91-5a41-8df9-5e7b65036369",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /custom/document/validate",
+        "operation": "servlet.request",
+        "path": "/custom/document/validate",
+        "resource_hash": "4f3dd860103161b9",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "8ddb2a16-e1c5-59ed-86d3-624cc59226c3",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /daypart/setup/{clientId}",
+        "operation": "servlet.request",
+        "path": "/daypart/setup/{clientId}",
+        "resource_hash": "53be39bf8caab7c3",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "81eef236-b86f-525f-9ccf-3c2bfb2d3ad1",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /masterfeed/getCredentials/{clientId}",
+        "operation": "servlet.request",
+        "path": "/masterfeed/getCredentials/{clientId}",
+        "resource_hash": "3061f656d53252c8",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "95796946-b9b9-5d80-a14a-606e72e77cdb",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /masterfeed/{documentId}/placements",
+        "operation": "servlet.request",
+        "path": "/masterfeed/{documentId}/placements",
+        "resource_hash": "e66dfceb327d875c",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "a5e6b3a5-972e-5e8b-8ea8-d905633095df",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /mbcs/document/{mbcsDocumentId}",
+        "operation": "servlet.request",
+        "path": "/mbcs/document/{mbcsDocumentId}",
+        "resource_hash": "c81b3f080aabecdb",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "fd6d1672-4c20-5a53-bfee-7679dca0320c",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /placement/{dcoDocumentId}/attributes",
+        "operation": "servlet.request",
+        "path": "/placement/{dcoDocumentId}/attributes",
+        "resource_hash": "d1366f5f71d8d6c",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "8da27b95-700f-52f1-8c74-68f4481adacd",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /placement/{dcoDocumentId}/attributesFromFile",
+        "operation": "servlet.request",
+        "path": "/placement/{dcoDocumentId}/attributesFromFile",
+        "resource_hash": "d6f18e8acee97cdb",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "e8ab756a-aefb-5aa7-afd5-39c04c5616a3",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /placement/{dcoDocumentId}/isParseDone",
+        "operation": "servlet.request",
+        "path": "/placement/{dcoDocumentId}/isParseDone",
+        "resource_hash": "a758908016c77775",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "3240ccd0-d3e1-52e9-b136-9f3f05be1b85",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /public/social-media-docs/{smDocumentId}",
+        "operation": "servlet.request",
+        "path": "/public/social-media-docs/{smDocumentId}",
+        "resource_hash": "31af4d45d4d4cfb3",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "ce462bf8-0cd7-5601-910a-292074c7d3e2",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /socialmedia/document/getIsBackgroundRemovalEnabled",
+        "operation": "servlet.request",
+        "path": "/socialmedia/document/getIsBackgroundRemovalEnabled",
+        "resource_hash": "cdafbe4d465d9fb4",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "37926b6e-e637-5c91-8208-9baf87ba7de6",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /socialmedia/document/{socialMediaDocumentId}",
+        "operation": "servlet.request",
+        "path": "/socialmedia/document/{socialMediaDocumentId}",
+        "resource_hash": "2c4a699ead5e8cc",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "ecc68763-6aba-5793-9a89-f9d52dda32bf",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /clients/{clientId}/external-images",
+        "operation": "servlet.request",
+        "path": "/clients/{clientId}/external-images",
+        "resource_hash": "e910e9513baefeed",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "c32cfc99-6262-574f-b03f-d0a6c929e8d6",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /clients/{clientId}/uploaded-images",
+        "operation": "servlet.request",
+        "path": "/clients/{clientId}/uploaded-images",
+        "resource_hash": "2e3e44a894d6e088",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "8ea81325-b818-5c69-bc6d-1c4734495f0d",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /clients/{clientId}/videos",
+        "operation": "servlet.request",
+        "path": "/clients/{clientId}/videos",
+        "resource_hash": "c513c29b61a94c05",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "80ab0862-7ed3-54ad-a6b8-f09e240a419a",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /contentMaps/archive/{documentId}",
+        "operation": "servlet.request",
+        "path": "/contentMaps/archive/{documentId}",
+        "resource_hash": "1c1354974721fea1",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "ed7bffb2-0633-5226-9e1c-66239ad2fad7",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /contentMaps/dictionary/fileUrl",
+        "operation": "servlet.request",
+        "path": "/contentMaps/dictionary/fileUrl",
+        "resource_hash": "84fc8ee1252f41a1",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "f273f17b-4c34-56bd-86a0-f2a916ca67a0",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /contentMaps/export/{documentId}",
+        "operation": "servlet.request",
+        "path": "/contentMaps/export/{documentId}",
+        "resource_hash": "5482137ff2c1e6f6",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "8787d7cb-e83f-5549-b423-79820676b10e",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /custom/copychart/{customDocumentId}",
+        "operation": "servlet.request",
+        "path": "/custom/copychart/{customDocumentId}",
+        "resource_hash": "8d42e700dffcbe3c",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "f534784f-af13-580d-86a6-5eef01fbe4ad",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /custom/document/fileUrl",
+        "operation": "servlet.request",
+        "path": "/custom/document/fileUrl",
+        "resource_hash": "3af61a634fd79541",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "258b67cb-40e9-52db-af28-028590a35432",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /custom/document/upload",
+        "operation": "servlet.request",
+        "path": "/custom/document/upload",
+        "resource_hash": "c309e637d1a1d82",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "694eaf22-2740-5185-85b7-e312d9ed7e11",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /custom/masterfeed/{customDocumentId}",
+        "operation": "servlet.request",
+        "path": "/custom/masterfeed/{customDocumentId}",
+        "resource_hash": "bad069d11c7c5054",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "829c7610-2647-55b7-98bd-bc67e0643da6",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /custom/rules/{customDocumentId}",
+        "operation": "servlet.request",
+        "path": "/custom/rules/{customDocumentId}",
+        "resource_hash": "d9753c878535a023",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "13453c65-7be1-588c-89f8-1b8ad52efe84",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /daypart/setup/{clientId}",
+        "operation": "servlet.request",
+        "path": "/daypart/setup/{clientId}",
+        "resource_hash": "2ce93bac0b61e6d7",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "382ccc1f-a95d-5f1d-b811-6d9c95ccd3fd",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /masterfeed/authorizeUserUrl/{documentDirectory}",
+        "operation": "servlet.request",
+        "path": "/masterfeed/authorizeUserUrl/{documentDirectory}",
+        "resource_hash": "aebf6a86e396e0b",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "d10af1a7-1ad4-5ba1-ab2e-7c2974eabfc8",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /masterfeed/{documentId}/exportUrl",
+        "operation": "servlet.request",
+        "path": "/masterfeed/{documentId}/exportUrl",
+        "resource_hash": "82207f6bd55cc1d4",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "c4520161-5418-5f58-8366-0d2336244094",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /mbcs/document/{mbcsDocumentId}",
+        "operation": "servlet.request",
+        "path": "/mbcs/document/{mbcsDocumentId}",
+        "resource_hash": "c6a5ef06d5e187b5",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "c28781e1-1070-543a-8862-c32e9d4d2817",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /public/custom-docs/comment",
+        "operation": "servlet.request",
+        "path": "/public/custom-docs/comment",
+        "resource_hash": "7f806abfd99fd24d",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "808547cb-aa9e-5459-9cd1-78b633fc98f8",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /public/default-docs/comment",
+        "operation": "servlet.request",
+        "path": "/public/default-docs/comment",
+        "resource_hash": "f9022eafadee3956",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "1d4c464a-f423-54fc-a10c-917197ae7a7d",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /public/social-media-docs/comment",
+        "operation": "servlet.request",
+        "path": "/public/social-media-docs/comment",
+        "resource_hash": "95f3d5fbf0627db0",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "4c2b099a-5069-559c-94a0-1d5332fbdce3",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /socialmedia/document/bulkRemoveBackground",
+        "operation": "servlet.request",
+        "path": "/socialmedia/document/bulkRemoveBackground",
+        "resource_hash": "e686707914f72dc3",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "ce90cda2-1e31-58b0-9e1f-6231fe26e2e2",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /socialmedia/document/fileUrl",
+        "operation": "servlet.request",
+        "path": "/socialmedia/document/fileUrl",
+        "resource_hash": "182000f547dab327",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "9c815931-d4e2-5f55-90a6-6e56e0e19f62",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /socialmedia/document/generateAndExportImage",
+        "operation": "servlet.request",
+        "path": "/socialmedia/document/generateAndExportImage",
+        "resource_hash": "e9bebeccc5fdf99b",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "6c22385a-0275-5d8c-b0cb-6b23d0788f35",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /socialmedia/document/generateImage",
+        "operation": "servlet.request",
+        "path": "/socialmedia/document/generateImage",
+        "resource_hash": "fee6b51f16cfdb3a",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "7669edb5-7dd8-51a3-864c-948407f00e96",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /socialmedia/document/generateVideoMP4",
+        "operation": "servlet.request",
+        "path": "/socialmedia/document/generateVideoMP4",
+        "resource_hash": "d4e36609816a3374",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "1ae9b1a1-2368-550b-8f99-084d3a75fbca",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /socialmedia/document/removeBackground",
+        "operation": "servlet.request",
+        "path": "/socialmedia/document/removeBackground",
+        "resource_hash": "f4cbdfbb9e5bb419",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "d09af10a-689d-5307-b79c-eea93a35e4e6",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /socialmedia/document/upload",
+        "operation": "servlet.request",
+        "path": "/socialmedia/document/upload",
+        "resource_hash": "a8e198ff463e45d0",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "115564b0-2e94-585f-91b0-7df9bf383840",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /socialmedia/rules/{smDocumentId}",
+        "operation": "servlet.request",
+        "path": "/socialmedia/rules/{smDocumentId}",
+        "resource_hash": "3adb21f3d92952",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "4bef5832-e47b-5d50-9d34-2b79223b617a",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "PUT",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "PUT /creativebuilder/custom/{settingsId}",
+        "operation": "servlet.request",
+        "path": "/creativebuilder/custom/{settingsId}",
+        "resource_hash": "dd47d1ca45414984",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "88fce33c-696b-5aaf-bbdb-812449a6116c",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "PUT",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "PUT /creativebuilder/default/{settingsId}",
+        "operation": "servlet.request",
+        "path": "/creativebuilder/default/{settingsId}",
+        "resource_hash": "cf1f0df7342ee922",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "38bbe5a4-0c58-5bdf-8713-43502c6b6448",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "PUT",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "PUT /socialmedia/creativebuilder/{settingsId}",
+        "operation": "servlet.request",
+        "path": "/socialmedia/creativebuilder/{settingsId}",
+        "resource_hash": "3440a2396a9ac211",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "b0f5af9c-01e9-57b4-9e7b-02325acdea48",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "PUT",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "PUT /socialmedia/{builderId}/templates",
+        "operation": "servlet.request",
+        "path": "/socialmedia/{builderId}/templates",
+        "resource_hash": "3148965329eeb2c",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "49dc9d4c-18c5-5a12-9f83-3f1b936fe020",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /creativebuilder/custom/values/{customDocumentId}",
+        "operation": "servlet.request",
+        "path": "/creativebuilder/custom/values/{customDocumentId}",
+        "resource_hash": "f5c5a61fe1fc3728",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "8bcc247a-7a05-56fc-a8a1-5507e46ee3aa",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /custom/clone/{dcoDocumentId}/status",
+        "operation": "servlet.request",
+        "path": "/custom/clone/{dcoDocumentId}/status",
+        "resource_hash": "61d4c48dd7121997",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "3edcda94-315f-53fb-9e80-f0bf0ed5c33f",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /custom/comments/document/{documentId}",
+        "operation": "servlet.request",
+        "path": "/custom/comments/document/{documentId}",
+        "resource_hash": "9c649768aed77a55",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "cde91f95-4b07-5972-a5d4-d75617b47d3a",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /custom/document/setup/attributes",
+        "operation": "servlet.request",
+        "path": "/custom/document/setup/attributes",
+        "resource_hash": "4f4e9c3e102cc6f7",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "a5bd95da-fa0b-51c2-af00-96cb936d0bdc",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /custom/document/{customDocumentId}/setup",
+        "operation": "servlet.request",
+        "path": "/custom/document/{customDocumentId}/setup",
+        "resource_hash": "8479977a577b8150",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "ae26cc99-dd79-5c10-9416-80f7757ac7d3",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /custom/document/{customDocumentId}/status",
+        "operation": "servlet.request",
+        "path": "/custom/document/{customDocumentId}/status",
+        "resource_hash": "ec9fd353c32994a8",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "9394931a-02ea-52dc-a101-ead19f3e145d",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /custom/masterfeed/{customDocumentId}/included",
+        "operation": "servlet.request",
+        "path": "/custom/masterfeed/{customDocumentId}/included",
+        "resource_hash": "f6655356bf3f8bd5",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "054c75c1-cd32-5203-97e8-8ba9d2b0c862",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /custom/rules/settings/{customDocumentId}",
+        "operation": "servlet.request",
+        "path": "/custom/rules/settings/{customDocumentId}",
+        "resource_hash": "74331775ab6061e5",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "8c4296c5-e814-5ff8-8226-4e1b253229a9",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /default/comments/document/{documentId}",
+        "operation": "servlet.request",
+        "path": "/default/comments/document/{documentId}",
+        "resource_hash": "2bdd8474dbafdec2",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "d642601e-b4c1-5aa7-8e55-f270a627aa98",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /dsp/dv360/pull/advertisers",
+        "operation": "servlet.request",
+        "path": "/dsp/dv360/pull/advertisers",
+        "resource_hash": "f9475da45d167582",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "5f2caab7-668b-51ea-a501-489bb7a00d67",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /dsp/dv360/pull/audiences",
+        "operation": "servlet.request",
+        "path": "/dsp/dv360/pull/audiences",
+        "resource_hash": "b7807f43c316e943",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "db2f4b7e-102d-5a66-986b-5468d3269cb7",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /dsp/dv360/pull/lineItems",
+        "operation": "servlet.request",
+        "path": "/dsp/dv360/pull/lineItems",
+        "resource_hash": "51526d273a2c503a",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "e8513bc2-0223-50bb-892b-4ce68ade9a29",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /masterfeed/sync/{documentId}/info",
+        "operation": "servlet.request",
+        "path": "/masterfeed/sync/{documentId}/info",
+        "resource_hash": "49711dd91615b753",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "065e34a9-e529-5b70-bdc5-bb33cca32e16",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /placement/{dcoDocumentId}/campaign/info",
+        "operation": "servlet.request",
+        "path": "/placement/{dcoDocumentId}/campaign/info",
+        "resource_hash": "79ccee210041f750",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "b7626892-e14c-5330-b82b-b7ad3518a1e7",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /public/custom-docs/document/{documentId}",
+        "operation": "servlet.request",
+        "path": "/public/custom-docs/document/{documentId}",
+        "resource_hash": "16e33266f8b5017d",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "d15ec6ce-af66-511a-b85a-005b21bfe322",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /public/custom-docs/settings/{customDocumentId}",
+        "operation": "servlet.request",
+        "path": "/public/custom-docs/settings/{customDocumentId}",
+        "resource_hash": "e7a8cdc9c34d9f02",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "b9fc00e9-05af-5bb0-9298-724a9b73da15",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /public/custom-docs/{customDocumentId}/values",
+        "operation": "servlet.request",
+        "path": "/public/custom-docs/{customDocumentId}/values",
+        "resource_hash": "7452c0d8d903c86e",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "c46bfae5-c4ff-5f40-a980-bee10d0b5d95",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /public/default-docs/document/{documentId}",
+        "operation": "servlet.request",
+        "path": "/public/default-docs/document/{documentId}",
+        "resource_hash": "1e0ba698fa2220e5",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "eea2b77f-c194-5680-b238-acf33d616660",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /public/default-docs/{dcoDocumentId}/creative-config",
+        "operation": "servlet.request",
+        "path": "/public/default-docs/{dcoDocumentId}/creative-config",
+        "resource_hash": "9ae16e33d676d542",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "14249aab-3e40-5db3-8a9c-9e1724a7bee4",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /public/default-docs/{dcoDocumentId}/values",
+        "operation": "servlet.request",
+        "path": "/public/default-docs/{dcoDocumentId}/values",
+        "resource_hash": "5e2fd598bc25e7f8",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "4fd2d746-9b9d-52b1-9226-3fa6e2b2a21a",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /public/social-media-docs/document/{documentId}",
+        "operation": "servlet.request",
+        "path": "/public/social-media-docs/document/{documentId}",
+        "resource_hash": "218d045bc84b06c9",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "fd0605af-db3d-5da7-8a61-1ac8efcb3e90",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /public/social-media-docs/settings/{smDocumentId}",
+        "operation": "servlet.request",
+        "path": "/public/social-media-docs/settings/{smDocumentId}",
+        "resource_hash": "34e5207a57b2ad0e",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "8854a81f-a85e-5060-a778-33c61b291c2e",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /public/social-media-docs/{smDocumentId}/templates",
+        "operation": "servlet.request",
+        "path": "/public/social-media-docs/{smDocumentId}/templates",
+        "resource_hash": "2b9977e534f82de3",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "7ddcd015-11c2-5d04-a6c1-7e6f18f9a7ad",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /public/social-media-docs/{smDocumentId}/values",
+        "operation": "servlet.request",
+        "path": "/public/social-media-docs/{smDocumentId}/values",
+        "resource_hash": "99b6402599ba5208",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "f6b71428-cefa-5580-a376-09bdb912ff24",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /socialmedia/clone/{dcoDocumentId}/status",
+        "operation": "servlet.request",
+        "path": "/socialmedia/clone/{dcoDocumentId}/status",
+        "resource_hash": "c4b90dfdb99e0d25",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "d85a167d-46f3-5e0e-a965-2efaf0dcf6cd",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /socialmedia/comments/document/{documentId}",
+        "operation": "servlet.request",
+        "path": "/socialmedia/comments/document/{documentId}",
+        "resource_hash": "cbac07b6427df46f",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "43bb793c-3837-569d-8991-0fca11879d2c",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /socialmedia/creativebuilder/{smDocumentId}/values",
+        "operation": "servlet.request",
+        "path": "/socialmedia/creativebuilder/{smDocumentId}/values",
+        "resource_hash": "d8838b12b16d90c8",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "bfeeebaa-9e16-5b80-a7b0-690b4850ab7f",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /socialmedia/document/firstRow/{documentId}",
+        "operation": "servlet.request",
+        "path": "/socialmedia/document/firstRow/{documentId}",
+        "resource_hash": "94be63560614b21a",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "07c07b8c-32dc-5c93-a416-23dade401fd0",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /socialmedia/document/refreshFile/{documentId}",
+        "operation": "servlet.request",
+        "path": "/socialmedia/document/refreshFile/{documentId}",
+        "resource_hash": "1bc648532f6d02c0",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "58e0e8b9-2a00-5e96-897d-32ed2c276658",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /socialmedia/document/refreshStatus/{documentId}",
+        "operation": "servlet.request",
+        "path": "/socialmedia/document/refreshStatus/{documentId}",
+        "resource_hash": "ac236dc9cc9a57f4",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "922f4cd2-9bbb-53c4-adec-44d3aba73918",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /socialmedia/document/{socialMediaDocumentId}/export-url",
+        "operation": "servlet.request",
+        "path": "/socialmedia/document/{socialMediaDocumentId}/export-url",
+        "resource_hash": "ff155a706532d977",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "d03fccdb-8888-5b4a-a1ed-dc82852a08a9",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "GET",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "GET /socialmedia/rules/settings/{smDocumentId}",
+        "operation": "servlet.request",
+        "path": "/socialmedia/rules/settings/{smDocumentId}",
+        "resource_hash": "504f70859c1f026b",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "7c1cc5bd-7155-5b07-a682-809488265875",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /clients/{clientId}/images/multiple-files",
+        "operation": "servlet.request",
+        "path": "/clients/{clientId}/images/multiple-files",
+        "resource_hash": "8cae175933066143",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "9b80a179-9a4f-51c2-8f6b-08ebba3b7a9f",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /custom/comments/approve/comment",
+        "operation": "servlet.request",
+        "path": "/custom/comments/approve/comment",
+        "resource_hash": "d58be01ea2f64512",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "959a82a9-4621-526c-b9e0-458fb60ab899",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /custom/document/archive/{customDocumentId}",
+        "operation": "servlet.request",
+        "path": "/custom/document/archive/{customDocumentId}",
+        "resource_hash": "6f9e0818a6906a3a",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "7282d23f-54ef-5d35-9b83-a669ad85a22c",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /custom/document/refresh/{customDocumentId}",
+        "operation": "servlet.request",
+        "path": "/custom/document/refresh/{customDocumentId}",
+        "resource_hash": "a2b047d7319244d",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "f0faa3bd-b962-59c6-a7c1-be7c6855b948",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /custom/document/{customDocumentId}/export-csv",
+        "operation": "servlet.request",
+        "path": "/custom/document/{customDocumentId}/export-csv",
+        "resource_hash": "d6a2ebafa9924a69",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "39db4252-2c6c-5d5b-ae8b-842171e7f2c7",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /custom/masterfeed/{documentId}/exportUrl",
+        "operation": "servlet.request",
+        "path": "/custom/masterfeed/{documentId}/exportUrl",
+        "resource_hash": "346939d2f0ff27be",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "051f5e08-dda3-572b-9089-1acb90db6513",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /default/comments/approve/comment",
+        "operation": "servlet.request",
+        "path": "/default/comments/approve/comment",
+        "resource_hash": "9ed109550585c069",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "9db5533e-74dc-5a29-abcd-28d08c55f226",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /general/comments/approve/comment",
+        "operation": "servlet.request",
+        "path": "/general/comments/approve/comment",
+        "resource_hash": "5bbe9a803bc62a12",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "ad808589-858e-5146-88d3-0ab80426fcb2",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /general/comments/approve/document",
+        "operation": "servlet.request",
+        "path": "/general/comments/approve/document",
+        "resource_hash": "81cbb874959cbc1f",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "c0c29267-5cbc-5209-be2b-89a57cbf2d22",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /mbcs/document/clone/{mbcsDocumentId}",
+        "operation": "servlet.request",
+        "path": "/mbcs/document/clone/{mbcsDocumentId}",
+        "resource_hash": "3992d0695d00222b",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "fb1d7b39-0239-5c4c-9c50-fdc18f6550f0",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /public/custom-docs/approve/comment",
+        "operation": "servlet.request",
+        "path": "/public/custom-docs/approve/comment",
+        "resource_hash": "1767c177b5c3b431",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "1b64c08a-121c-52b4-a6e3-9cace7ef0968",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /public/default-docs/approve/comment",
+        "operation": "servlet.request",
+        "path": "/public/default-docs/approve/comment",
+        "resource_hash": "72debcadd7dc994e",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "1720b1a5-8676-54ee-8d81-08bf088385db",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /public/general-comments/approve/comment",
+        "operation": "servlet.request",
+        "path": "/public/general-comments/approve/comment",
+        "resource_hash": "1168fbcffb57ca4c",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "1ee65ea8-4aff-5ebb-bf29-ccf0c2bc31de",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /public/general-comments/approve/document",
+        "operation": "servlet.request",
+        "path": "/public/general-comments/approve/document",
+        "resource_hash": "36b34c4a122e74fc",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "29991af3-ff1d-52cf-87a7-a6486f90aa01",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /public/social-media-docs/approve/comment",
+        "operation": "servlet.request",
+        "path": "/public/social-media-docs/approve/comment",
+        "resource_hash": "601b8a43b185501",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "902b7caa-fadb-508f-8d99-a1bf8827dbc9",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /public/social-media-docs/approve/document",
+        "operation": "servlet.request",
+        "path": "/public/social-media-docs/approve/document",
+        "resource_hash": "4e1ad359a21fa9a5",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "bce93a07-d404-53c9-983d-9c0077774023",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /socialmedia/comments/approve/comment",
+        "operation": "servlet.request",
+        "path": "/socialmedia/comments/approve/comment",
+        "resource_hash": "fe4bef6626619526",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "255a3078-1791-5a75-91f4-ae3d9594977d",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /socialmedia/comments/approve/document",
+        "operation": "servlet.request",
+        "path": "/socialmedia/comments/approve/document",
+        "resource_hash": "3016c07ef8667d2d",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "f4ab31d6-8d06-5a69-ab2f-59100a5d1133",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /socialmedia/document/archive/{documentId}",
+        "operation": "servlet.request",
+        "path": "/socialmedia/document/archive/{documentId}",
+        "resource_hash": "30c227c1c0e8ccd1",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "17a9c07a-e149-5276-a7b7-5c60a7cfe068",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /socialmedia/document/exportAll/{socialMediaDocumentId}",
+        "operation": "servlet.request",
+        "path": "/socialmedia/document/exportAll/{socialMediaDocumentId}",
+        "resource_hash": "303bc7e245cf0446",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "2b29caa6-5b79-5b12-b5c2-2cfdf7b17e6f",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "POST",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "POST /socialmedia/document/refresh/{socialMediaDocumentId}",
+        "operation": "servlet.request",
+        "path": "/socialmedia/document/refresh/{socialMediaDocumentId}",
+        "resource_hash": "6e543985208420c7",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "0eec8573-1541-5594-a6a2-b85515d719ec",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "DELETE",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "DELETE /buildertemplate/{templateId}",
+        "operation": "servlet.request",
+        "path": "/buildertemplate/{templateId}",
+        "resource_hash": "9170114a71567ca1",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "10144411-27e1-537f-abbe-b028db1b7d61",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "DELETE",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "DELETE /custom/rules/{ruleSettingId}",
+        "operation": "servlet.request",
+        "path": "/custom/rules/{ruleSettingId}",
+        "resource_hash": "4a421259c16e0a86",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "7e6fa384-ccb9-5f10-a031-0f94af787300",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "DELETE",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "DELETE /socialmedia/rules/{ruleSettingId}",
+        "operation": "servlet.request",
+        "path": "/socialmedia/rules/{ruleSettingId}",
+        "resource_hash": "2fc9e228b3f07632",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "7a89ece7-9b5e-5dd3-a82d-e220662c09c7",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "DELETE",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "DELETE /custom/rules/size/{size}",
+        "operation": "servlet.request",
+        "path": "/custom/rules/size/{size}",
+        "resource_hash": "a68f3ebd74d1bb30",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "ca6b5322-c36f-539e-85ec-6eeedb5c38c7",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "DELETE",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "DELETE /socialmedia/rules/size/{size}",
+        "operation": "servlet.request",
+        "path": "/socialmedia/rules/size/{size}",
+        "resource_hash": "40684811b7d18ad6",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "54309ca2-73bf-53a5-b9fb-620abf91aeba",
+      "type": "endpoint",
+      "attributes": {
+        "api_security": {
+          "findings_count": {
+
+          },
+          "vulnerabilities_count": {
+
+          }
+        },
+        "api_tests": [],
+        "associated_definitions": [],
+        "dependencies": {
+
+        },
+        "method": "PATCH",
+        "metrics": {
+          "request_count": 0,
+          "request_rate": 0,
+          "error_count": 0,
+          "error_rate": 0,
+          "p90_duration": 0,
+          "p95_duration": 0
+        },
+        "monitor_counts": null,
+        "name": "PATCH /console/tiles/{id}",
+        "operation": "servlet.request",
+        "path": "/console/tiles/{id}",
+        "resource_hash": "6fa9c58e6ad05d68",
+        "service": "dcocreatives",
+        "unscoped_services_associated_definitions": []
+      },
+      "relationships": {
+        "associated_apis": {
+          "data": []
+        }
+      }
+    }
+  ],
+  "meta": {
+    "pagination": {
+      "current": 1,
+      "size": 1000
+    }
+  }
+}
