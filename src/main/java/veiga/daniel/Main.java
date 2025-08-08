@@ -32,7 +32,7 @@ public class Main {
         JsonNode dataDogEndpointsJsonNode = objectMapper.readTree(dataDogEndpointsJsonString);
         List<String> dataDogEndpoints = new ArrayList<>();
         dataDogEndpointsJsonNode.path("data").forEach(node ->
-                dataDogEndpoints.add(node.path("attributes").path(".path").toString())
+                dataDogEndpoints.add(node.path("attributes").path("path").textValue())
         );
 
         JsonNode springActuatorMappingsJsonNode = objectMapper.readTree(springActuatorMappingsJsonString);
@@ -48,7 +48,7 @@ public class Main {
                                 .path("details")
                                 .path("requestMappingConditions")
                                 .path("patterns").forEach(pattern ->
-                                        springMappingsPaths.add(pattern.toString())
+                                        springMappingsPaths.add(pattern.textValue())
                                 )
                 );
 
