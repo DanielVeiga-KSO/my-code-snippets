@@ -1,105 +1,114 @@
-/Users/dmveiga/.sdkman/candidates/java/21.0.8-oracle/bin/java -javaagent:/Applications/IntelliJ IDEA CE.app/Contents/lib/idea_rt.jar=57321 -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath /Users/dmveiga/dev/git-repo/my-code-snippets/target/test-classes:/Users/dmveiga/dev/git-repo/my-code-snippets/target/classes:/Users/dmveiga/Library/CloudStorage/OneDrive-Interpublic/m2-repo/com/fasterxml/jackson/core/jackson-databind/2.17.2/jackson-databind-2.17.2.jar:/Users/dmveiga/Library/CloudStorage/OneDrive-Interpublic/m2-repo/com/fasterxml/jackson/core/jackson-annotations/2.17.2/jackson-annotations-2.17.2.jar:/Users/dmveiga/Library/CloudStorage/OneDrive-Interpublic/m2-repo/com/fasterxml/jackson/core/jackson-core/2.17.2/jackson-core-2.17.2.jar:/Users/dmveiga/Library/CloudStorage/OneDrive-Interpublic/m2-repo/org/slf4j/slf4j-api/2.0.13/slf4j-api-2.0.13.jar:/Users/dmveiga/Library/CloudStorage/OneDrive-Interpublic/m2-repo/ch/qos/logback/logback-classic/1.5.6/logback-classic-1.5.6.jar:/Users/dmveiga/Library/CloudStorage/OneDrive-Interpublic/m2-repo/ch/qos/logback/logback-core/1.5.6/logback-core-1.5.6.jar veiga.daniel.Main
-11:09:20.114 [main] INFO  default - /adServers
-11:09:20.115 [main] INFO  default - /clients
-11:09:20.115 [main] INFO  default - /clients/{clientId}
-11:09:20.115 [main] INFO  default - /clients/{clientId}/colors
-11:09:20.115 [main] INFO  default - /clients/{clientId}/fonts
-11:09:20.115 [main] INFO  default - /clients/{clientId}/images
-11:09:20.115 [main] INFO  default - /clients/{clientId}/images/zip
-11:09:20.115 [main] INFO  default - /clients/{clientId}/logos
-11:09:20.115 [main] INFO  default - /clients/{clientId}/logos/zip
-11:09:20.115 [main] INFO  default - /clients/{clientId}/shapes
-11:09:20.115 [main] INFO  default - /clients/{clientId}/shapes/zip
-11:09:20.115 [main] INFO  default - /contentMaps/metadata/default
-11:09:20.115 [main] INFO  default - /contentMaps/migrate
-11:09:20.115 [main] INFO  default - /contentMaps/pollingStatus
-11:09:20.115 [main] INFO  default - /contentMaps/triggerType/default
-11:09:20.115 [main] INFO  default - /contentMaps/{dcoDocumentId}/evict
-11:09:20.115 [main] INFO  default - /contentMaps/{dcoDocumentId}/uploadDictionary
-11:09:20.115 [main] INFO  default - /creativebuilder/custom/{builderId}
-11:09:20.115 [main] INFO  default - /creativebuilder/custom/{customDocumentId}
-11:09:20.115 [main] INFO  default - /creativebuilder/{builderId}
-11:09:20.115 [main] INFO  default - /custom/comments/approve/builder
-11:09:20.115 [main] INFO  default - /custom/comments/approve/content-map
-11:09:20.115 [main] INFO  default - /custom/comments/approve/document
-11:09:20.115 [main] INFO  default - /custom/comments/builder/{builderId}
-11:09:20.115 [main] INFO  default - /custom/document/refreshFile/{documentId}
-11:09:20.115 [main] INFO  default - /custom/document/refreshStatus/{documentId}
-11:09:20.115 [main] INFO  default - /custom/document/skipAssociation
-11:09:20.115 [main] INFO  default - /custom/document/{customDocumentId}/export
-11:09:20.115 [main] INFO  default - /custom/rules/duplicates
-11:09:20.115 [main] INFO  default - /custom/rules/{customBuilderId}
-11:09:20.115 [main] INFO  default - /default/comments/approve/builder
-11:09:20.115 [main] INFO  default - /default/comments/approve/content-map
-11:09:20.115 [main] INFO  default - /default/comments/approve/document
-11:09:20.115 [main] INFO  default - /default/comments/builder/{builderId}
-11:09:20.115 [main] INFO  default - /default/rules/settings/{dcoDocumentId}
-11:09:20.115 [main] INFO  default - /default/rules/size/{size}
-11:09:20.115 [main] INFO  default - /default/rules/{dcoBuilderId}
-11:09:20.115 [main] INFO  default - /default/rules/{dcoDocumentId}
-11:09:20.115 [main] INFO  default - /default/rules/{ruleSettingId}
-11:09:20.115 [main] INFO  default - /dv360assets/advertisers
-11:09:20.115 [main] INFO  default - /dv360auth/createEmptyCredential
-11:09:20.115 [main] INFO  default - /dv360auth/deleteCredential
-11:09:20.115 [main] INFO  default - /dv360auth/getCredential
-11:09:20.115 [main] INFO  default - /dv360auth/listCredentials
-11:09:20.115 [main] INFO  default - /dv360auth/mockUi
-11:09:20.115 [main] INFO  default - /dv360auth/receiveRedirect
-11:09:20.115 [main] INFO  default - /dv360auth/redirectUrl
-11:09:20.115 [main] INFO  default - /dv360auth/setPartnerId
-11:09:20.115 [main] INFO  default - /error
-11:09:20.115 [main] INFO  default - /facebook/adSet
-11:09:20.115 [main] INFO  default - /facebook/push
-11:09:20.115 [main] INFO  default - /facebook/pushVideo
-11:09:20.115 [main] INFO  default - /feedSheet/validate
-11:09:20.115 [main] INFO  default - /feedSheet/validate/{requestId}
-11:09:20.115 [main] INFO  default - /feedSheet/validate/{requestId}/export
-11:09:20.115 [main] INFO  default - /geo/upload
-11:09:20.115 [main] INFO  default - /manual/sync/custom
-11:09:20.115 [main] INFO  default - /manual/sync/dco
-11:09:20.115 [main] INFO  default - /masterfeed/authorizeUserUrl
-11:09:20.115 [main] INFO  default - /masterfeed/updateContentMapRows
-11:09:20.115 [main] INFO  default - /masterfeed/{documentId}/export
-11:09:20.115 [main] INFO  default - /mbcs/document/refresh/{mbcsDocumentId}
-11:09:20.115 [main] INFO  default - /placement/adServerFiles
-11:09:20.115 [main] INFO  default - /placement/selectedPlacements
-11:09:20.115 [main] INFO  default - /placement/selectedPlacementsFromFile
-11:09:20.115 [main] INFO  default - /placement/{dcoDocumentId}/isPullDone
-11:09:20.115 [main] INFO  default - /public/custom-docs/approve/builder
-11:09:20.115 [main] INFO  default - /public/custom-docs/approve/content-map
-11:09:20.115 [main] INFO  default - /public/custom-docs/approve/document
-11:09:20.115 [main] INFO  default - /public/custom-docs/builder/{builderId}
-11:09:20.115 [main] INFO  default - /public/custom-docs/{customDocumentId}/creative-config
-11:09:20.115 [main] INFO  default - /public/default-docs/approve/builder
-11:09:20.115 [main] INFO  default - /public/default-docs/approve/content-map
-11:09:20.115 [main] INFO  default - /public/default-docs/approve/document
-11:09:20.115 [main] INFO  default - /public/default-docs/builder/{builderId}
-11:09:20.115 [main] INFO  default - /public/social-media-docs/approve/builder
-11:09:20.115 [main] INFO  default - /public/social-media-docs/approve/content-map
-11:09:20.115 [main] INFO  default - /public/social-media-docs/builder/{builderId}
-11:09:20.115 [main] INFO  default - /public/social-media-docs/{smDocumentId}/creative-config
-11:09:20.115 [main] INFO  default - /reports/defaultRate/{clientId}
-11:09:20.115 [main] INFO  default - /reports/defaultRate/{clientId}/information
-11:09:20.115 [main] INFO  default - /screenshotTool/uploadFile/adServerFile
-11:09:20.115 [main] INFO  default - /shapes/basic
-11:09:20.115 [main] INFO  default - /social-media/{docId}/content/{mapId}/creatives
-11:09:20.115 [main] INFO  default - /socialmedia/comments/approve/builder
-11:09:20.115 [main] INFO  default - /socialmedia/comments/approve/content-map
-11:09:20.115 [main] INFO  default - /socialmedia/comments/builder/{builderId}
-11:09:20.115 [main] INFO  default - /socialmedia/creativebuilder/creativesbuilderclientinfo
-11:09:20.115 [main] INFO  default - /socialmedia/creativebuilder/{smDocumentId}
-11:09:20.115 [main] INFO  default - /socialmedia/document/creativesbuilder/delete-blocked
-11:09:20.116 [main] INFO  default - /socialmedia/document/creativesbuilder/delete-doc/{docId}
-11:09:20.116 [main] INFO  default - /socialmedia/document/export/{socialMediaDocumentId}
-11:09:20.116 [main] INFO  default - /socialmedia/document/generateVideo
-11:09:20.116 [main] INFO  default - /socialmedia/document/refreshifneeded/{socialMediaDocumentId}
-11:09:20.116 [main] INFO  default - /socialmedia/document/triggerautorefresh
-11:09:20.116 [main] INFO  default - /socialmedia/document/unblock/{socialMediaDocumentId}
-11:09:20.116 [main] INFO  default - /socialmedia/document/updateChecksum
-11:09:20.116 [main] INFO  default - /socialmedia/rules/duplicates
-11:09:20.116 [main] INFO  default - /socialmedia/rules/{smBuilderId}
-11:09:20.116 [main] INFO  default - /swagger-resources
-11:09:20.116 [main] INFO  default - /swagger-resources/configuration/security
-11:09:20.116 [main] INFO  default - /swagger-resources/configuration/ui
+/Users/dmveiga/.sdkman/candidates/java/21.0.8-oracle/bin/java -javaagent:/Applications/IntelliJ IDEA CE.app/Contents/lib/idea_rt.jar=50517 -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath /Users/dmveiga/dev/git-repo/my-code-snippets/target/classes:/Users/dmveiga/Library/CloudStorage/OneDrive-Interpublic/m2-repo/com/fasterxml/jackson/core/jackson-databind/2.17.2/jackson-databind-2.17.2.jar:/Users/dmveiga/Library/CloudStorage/OneDrive-Interpublic/m2-repo/com/fasterxml/jackson/core/jackson-annotations/2.17.2/jackson-annotations-2.17.2.jar:/Users/dmveiga/Library/CloudStorage/OneDrive-Interpublic/m2-repo/com/fasterxml/jackson/core/jackson-core/2.17.2/jackson-core-2.17.2.jar:/Users/dmveiga/Library/CloudStorage/OneDrive-Interpublic/m2-repo/org/slf4j/slf4j-api/2.0.13/slf4j-api-2.0.13.jar:/Users/dmveiga/Library/CloudStorage/OneDrive-Interpublic/m2-repo/ch/qos/logback/logback-classic/1.5.13/logback-classic-1.5.13.jar:/Users/dmveiga/Library/CloudStorage/OneDrive-Interpublic/m2-repo/ch/qos/logback/logback-core/1.5.13/logback-core-1.5.13.jar:/Users/dmveiga/Library/CloudStorage/OneDrive-Interpublic/m2-repo/org/projectlombok/lombok/1.18.38/lombok-1.18.38.jar veiga.daniel.Main
+17:09:26.208 [main] INFO  default - /adServers - GET - com.cadreon.creatives.dco.controller.adserver.AdServerController#adServerTypes
+17:09:26.209 [main] INFO  default - /clients - GET - com.cadreon.creatives.dco.controller.ClientController#getClientData
+17:09:26.209 [main] INFO  default - /clients/{clientId} - DELETE - com.cadreon.creatives.dco.controller.creativesbuilder.ResourceController#deleteAssets
+17:09:26.209 [main] INFO  default - /clients/{clientId}/colors - GET - com.cadreon.creatives.dco.controller.creativesbuilder.ResourceController#retrieveAllColors
+17:09:26.209 [main] INFO  default - /clients/{clientId}/colors - POST - com.cadreon.creatives.dco.controller.creativesbuilder.ResourceController#createColorResource
+17:09:26.209 [main] INFO  default - /clients/{clientId}/fonts - POST - com.cadreon.creatives.dco.controller.creativesbuilder.ResourceController#createFontResource
+17:09:26.209 [main] INFO  default - /clients/{clientId}/fonts - GET - com.cadreon.creatives.dco.controller.creativesbuilder.ResourceController#retrieveAllFonts
+17:09:26.209 [main] INFO  default - /clients/{clientId}/images - POST - com.cadreon.creatives.dco.controller.creativesbuilder.ResourceController#createImageResource
+17:09:26.209 [main] INFO  default - /clients/{clientId}/images - GET - com.cadreon.creatives.dco.controller.creativesbuilder.ResourceController#retrieveAllImages
+17:09:26.209 [main] INFO  default - /clients/{clientId}/images/zip - POST - com.cadreon.creatives.dco.controller.creativesbuilder.ResourceController#createImagesFromZip
+17:09:26.209 [main] INFO  default - /clients/{clientId}/logos - GET - com.cadreon.creatives.dco.controller.creativesbuilder.ResourceController#retrieveAllLogos
+17:09:26.209 [main] INFO  default - /clients/{clientId}/logos - POST - com.cadreon.creatives.dco.controller.creativesbuilder.ResourceController#createLogoResource
+17:09:26.209 [main] INFO  default - /clients/{clientId}/logos/zip - POST - com.cadreon.creatives.dco.controller.creativesbuilder.ResourceController#createLogosFromZip
+17:09:26.209 [main] INFO  default - /clients/{clientId}/shapes - POST - com.cadreon.creatives.dco.controller.creativesbuilder.ResourceController#createShapeResource
+17:09:26.209 [main] INFO  default - /clients/{clientId}/shapes - GET - com.cadreon.creatives.dco.controller.creativesbuilder.ResourceController#retrieveAllShapes
+17:09:26.209 [main] INFO  default - /clients/{clientId}/shapes/zip - POST - com.cadreon.creatives.dco.controller.creativesbuilder.ResourceController#createShapesFromZip
+17:09:26.209 [main] INFO  default - /contentMaps - GET - com.cadreon.creatives.dco.controller.ContentMapController#getDcoDocuments
+17:09:26.209 [main] INFO  default - /contentMaps/metadata/default - GET - com.cadreon.creatives.dco.controller.ContentMapController#getDefaultMetadataTags
+17:09:26.209 [main] INFO  default - /contentMaps/migrate - POST - com.cadreon.creatives.dco.controller.ContentMapController#migrateFoundationalEntities
+17:09:26.209 [main] INFO  default - /contentMaps/pollingStatus - GET - com.cadreon.creatives.dco.controller.ContentMapController#getStatusCampaignWorkbookClone
+17:09:26.209 [main] INFO  default - /contentMaps/triggerType/default - GET - com.cadreon.creatives.dco.controller.ContentMapController#getDefaultTriggerTypes
+17:09:26.209 [main] INFO  default - /contentMaps/{dcoDocumentId}/evict - GET - com.cadreon.creatives.dco.controller.ContentMapController#evict
+17:09:26.209 [main] INFO  default - /contentMaps/{dcoDocumentId}/uploadDictionary - PUT - com.cadreon.creatives.dco.controller.ContentMapController#uploadDictionaryFile
+17:09:26.209 [main] INFO  default - /creativebuilder/custom/{builderId} - DELETE - com.cadreon.creatives.dco.controller.CreativeBuilderControllerV3#removeCreativeBuilderV3CustomDocument
+17:09:26.209 [main] INFO  default - /creativebuilder/custom/{customDocumentId} - GET - com.cadreon.creatives.dco.controller.CreativeBuilderControllerV3#getCreativeBuilderV2CustomDocument
+17:09:26.209 [main] INFO  default - /creativebuilder/custom/{customDocumentId} - PUT - com.cadreon.creatives.dco.controller.CreativeBuilderControllerV3#saveCreativeBuilderV3CustomDocument
+17:09:26.209 [main] INFO  default - /creativebuilder/{builderId} - DELETE - com.cadreon.creatives.dco.controller.CreativeBuilderControllerV3#removeCreativeBuilderV3DcoDocument
+17:09:26.209 [main] INFO  default - /custom/comments/approve/builder - POST - com.cadreon.creatives.dco.controller.creativesbuilder.comments.CustomBuilderCommentController#approveAllCustomBuilderCommentsByBuilderId
+17:09:26.209 [main] INFO  default - /custom/comments/approve/content-map - POST - com.cadreon.creatives.dco.controller.creativesbuilder.comments.CustomBuilderCommentController#approveAllCustomBuilderCommentsByContentMapId
+17:09:26.209 [main] INFO  default - /custom/comments/approve/document - POST - com.cadreon.creatives.dco.controller.creativesbuilder.comments.CustomBuilderCommentController#approveAllCustomBuilderCommentsByDocumentId
+17:09:26.209 [main] INFO  default - /custom/comments/builder/{builderId} - GET - com.cadreon.creatives.dco.controller.creativesbuilder.comments.CustomBuilderCommentController#getCustomBuilderComments
+17:09:26.209 [main] INFO  default - /custom/document - GET - com.cadreon.creatives.dco.controller.customworkbook.CustomDocumentController#getCustomDocuments
+17:09:26.209 [main] INFO  default - /custom/document/refreshFile/{documentId} - GET - com.cadreon.creatives.dco.controller.customworkbook.CustomDocumentController#getRefreshStatusFile
+17:09:26.209 [main] INFO  default - /custom/document/refreshStatus/{documentId} - GET - com.cadreon.creatives.dco.controller.customworkbook.CustomDocumentController#getRefreshStatus
+17:09:26.209 [main] INFO  default - /custom/document/skipAssociation - POST - com.cadreon.creatives.dco.controller.customworkbook.CustomDocumentController#skipAssociationUpdate
+17:09:26.209 [main] INFO  default - /custom/document/{customDocumentId}/export - POST - com.cadreon.creatives.dco.controller.customworkbook.CustomDocumentController#exportCustomDocument
+17:09:26.209 [main] INFO  default - /custom/masterfeed/{documentId}/exportUrl - GET - com.cadreon.creatives.dco.controller.customworkbook.CustomMasterFeedController#masterFeedGetCsvUrl
+17:09:26.209 [main] INFO  default - /custom/rules/duplicates - DELETE - com.cadreon.creatives.dco.controller.creativesbuilder.CustomRuleSettingsController#removeDuplicates
+17:09:26.209 [main] INFO  default - /custom/rules/{customBuilderId} - GET - com.cadreon.creatives.dco.controller.creativesbuilder.CustomRuleSettingsController#getCustomRuleSettings
+17:09:26.209 [main] INFO  default - /default/comments/approve/builder - POST - com.cadreon.creatives.dco.controller.creativesbuilder.comments.DefaultBuilderCommentController#approveAllDefaultBuilderCommentsByBuilderId
+17:09:26.209 [main] INFO  default - /default/comments/approve/content-map - POST - com.cadreon.creatives.dco.controller.creativesbuilder.comments.DefaultBuilderCommentController#approveAllDefaultBuilderCommentsByContentMapId
+17:09:26.209 [main] INFO  default - /default/comments/approve/document - POST - com.cadreon.creatives.dco.controller.creativesbuilder.comments.DefaultBuilderCommentController#approveAllDefaultBuilderCommentsByDocumentId
+17:09:26.209 [main] INFO  default - /default/comments/builder/{builderId} - GET - com.cadreon.creatives.dco.controller.creativesbuilder.comments.DefaultBuilderCommentController#getDefaultBuilderComments
+17:09:26.209 [main] INFO  default - /default/rules/settings/{dcoDocumentId} - GET - com.cadreon.creatives.dco.controller.creativesbuilder.DcoRuleSettingsController#getDcoRulesBySize
+17:09:26.209 [main] INFO  default - /default/rules/size/{size} - DELETE - com.cadreon.creatives.dco.controller.creativesbuilder.DcoRuleSettingsController#removeDcoRuleSettingsBySize
+17:09:26.209 [main] INFO  default - /default/rules/{dcoBuilderId} - GET - com.cadreon.creatives.dco.controller.creativesbuilder.DcoRuleSettingsController#getDcoRuleSettings
+17:09:26.209 [main] INFO  default - /default/rules/{dcoDocumentId} - POST - com.cadreon.creatives.dco.controller.creativesbuilder.DcoRuleSettingsController#saveDcoRuleSettings
+17:09:26.209 [main] INFO  default - /default/rules/{ruleSettingId} - DELETE - com.cadreon.creatives.dco.controller.creativesbuilder.DcoRuleSettingsController#removeDcoRuleSettingsById
+17:09:26.209 [main] INFO  default - /dv360assets/advertisers - GET - com.cadreon.creatives.dco.controller.dsp.DV360AssetsController#listAdvertisers
+17:09:26.209 [main] INFO  default - /dv360auth/createEmptyCredential - POST - com.cadreon.creatives.dco.controller.dsp.DV360AuthController#createEmptyCredential
+17:09:26.209 [main] INFO  default - /dv360auth/deleteCredential - DELETE - com.cadreon.creatives.dco.controller.dsp.DV360AuthController#deleteCredential
+17:09:26.209 [main] INFO  default - /dv360auth/getCredential - GET - com.cadreon.creatives.dco.controller.dsp.DV360AuthController#getCredential
+17:09:26.209 [main] INFO  default - /dv360auth/listCredentials - GET - com.cadreon.creatives.dco.controller.dsp.DV360AuthController#listCredentials
+17:09:26.209 [main] INFO  default - /dv360auth/mockUi - GET - com.cadreon.creatives.dco.controller.dsp.DV360AuthController#mockUi
+17:09:26.209 [main] INFO  default - /dv360auth/receiveRedirect - GET - com.cadreon.creatives.dco.controller.dsp.DV360AuthController#receiveRedirect
+17:09:26.209 [main] INFO  default - /dv360auth/redirectUrl - GET - com.cadreon.creatives.dco.controller.dsp.DV360AuthController#getRedirectUrl
+17:09:26.209 [main] INFO  default - /dv360auth/setPartnerId - PUT - com.cadreon.creatives.dco.controller.dsp.DV360AuthController#setPartnerId
+17:09:26.209 [main] INFO  default - /facebook/adSet - GET - com.cadreon.creatives.dco.controller.facebook.FacebookMarketingController#getAdSets
+17:09:26.209 [main] INFO  default - /facebook/push - POST - com.cadreon.creatives.dco.controller.facebook.FacebookMarketingController#pushCreative
+17:09:26.209 [main] INFO  default - /facebook/pushVideo - POST - com.cadreon.creatives.dco.controller.facebook.FacebookMarketingController#pushVideo
+17:09:26.209 [main] INFO  default - /feedSheet/validate - POST - com.cadreon.creatives.dco.controller.DataFeedValidationController#submitValidateDataFeedRequest
+17:09:26.209 [main] INFO  default - /feedSheet/validate/{requestId} - GET - com.cadreon.creatives.dco.controller.DataFeedValidationController#getStatusOfDataFeedValidation
+17:09:26.209 [main] INFO  default - /feedSheet/validate/{requestId}/export - GET - com.cadreon.creatives.dco.controller.DataFeedValidationController#exportProcessedDataFeed
+17:09:26.209 [main] INFO  default - /geo/upload - POST - com.cadreon.creatives.dco.controller.GeoLocationController#processGeoLocationFile
+17:09:26.209 [main] INFO  default - /manual/sync/custom - POST - com.cadreon.creatives.dco.controller.ManualSyncController#customDocumentsManualSync
+17:09:26.209 [main] INFO  default - /manual/sync/dco - POST - com.cadreon.creatives.dco.controller.ManualSyncController#dcoDocumentsManualSync
+17:09:26.210 [main] INFO  default - /masterfeed/authorizeUserUrl - POST - com.cadreon.creatives.dco.controller.MasterFeedController#masterFeedAuthorizeUrlAccess
+17:09:26.210 [main] INFO  default - /masterfeed/updateContentMapRows - POST - com.cadreon.creatives.dco.controller.MasterFeedController#updateAllDcoDocumentsRows
+17:09:26.210 [main] INFO  default - /masterfeed/{documentId}/export - POST - com.cadreon.creatives.dco.controller.MasterFeedController#masterFeedExportFile
+17:09:26.210 [main] INFO  default - /masterfeed/{documentId}/exportUrl - GET - com.cadreon.creatives.dco.controller.MasterFeedController#masterFeedGetCsvUrl
+17:09:26.210 [main] INFO  default - /mbcs/document/refresh/{mbcsDocumentId} - POST - com.cadreon.creatives.dco.controller.mbcsworkbook.MbcsDocumentController#refreshMbcsDocument
+17:09:26.210 [main] INFO  default - /placement/adServerFiles - GET - com.cadreon.creatives.dco.controller.PlacementController#getAdServerFiles
+17:09:26.210 [main] INFO  default - /placement/selectedPlacements - POST - com.cadreon.creatives.dco.controller.PlacementController#listAllSelectedPlacementsFromCampaign
+17:09:26.210 [main] INFO  default - /placement/selectedPlacementsFromFile - POST - com.cadreon.creatives.dco.controller.PlacementController#listAllSelectedPlacementsFromFile
+17:09:26.210 [main] INFO  default - /placement/{dcoDocumentId}/isPullDone - GET - com.cadreon.creatives.dco.controller.PlacementController#isPullPlacementsFromCampaignDone
+17:09:26.210 [main] INFO  default - /public/custom-docs/approve/builder - POST - com.cadreon.creatives.dco.controller.customworkbook.PublicCWController#approveAllCustomBuilderCommentsByBuilderId
+17:09:26.210 [main] INFO  default - /public/custom-docs/approve/content-map - POST - com.cadreon.creatives.dco.controller.customworkbook.PublicCWController#approveAllCustomBuilderCommentsByContentMapId
+17:09:26.210 [main] INFO  default - /public/custom-docs/approve/document - POST - com.cadreon.creatives.dco.controller.customworkbook.PublicCWController#approveAllCustomBuilderCommentsByDocumentId
+17:09:26.210 [main] INFO  default - /public/custom-docs/builder/{builderId} - GET - com.cadreon.creatives.dco.controller.customworkbook.PublicCWController#getCustomBuilderComments
+17:09:26.210 [main] INFO  default - /public/custom-docs/{customDocumentId}/creative-config - GET - com.cadreon.creatives.dco.controller.customworkbook.PublicCWController#getCreativeBuilderV2CustomDocument
+17:09:26.210 [main] INFO  default - /public/default-docs/approve/builder - POST - com.cadreon.creatives.dco.controller.defaultworkbook.PublicDWController#approveAllDefaultBuilderCommentsByBuilderId
+17:09:26.210 [main] INFO  default - /public/default-docs/approve/content-map - POST - com.cadreon.creatives.dco.controller.defaultworkbook.PublicDWController#approveAllDefaultBuilderCommentsByContentMapId
+17:09:26.210 [main] INFO  default - /public/default-docs/approve/document - POST - com.cadreon.creatives.dco.controller.defaultworkbook.PublicDWController#approveAllDefaultBuilderCommentsByDocumentId
+17:09:26.210 [main] INFO  default - /public/default-docs/builder/{builderId} - GET - com.cadreon.creatives.dco.controller.defaultworkbook.PublicDWController#getDefaultBuilderComments
+17:09:26.210 [main] INFO  default - /public/social-media-docs/approve/builder - POST - com.cadreon.creatives.dco.controller.socialmedia.PublicResourceController#approveAllSMBuilderCommentsByBuilderId
+17:09:26.210 [main] INFO  default - /public/social-media-docs/approve/content-map - POST - com.cadreon.creatives.dco.controller.socialmedia.PublicResourceController#approveAllSMBuilderCommentsByContentMapId
+17:09:26.210 [main] INFO  default - /public/social-media-docs/builder/{builderId} - GET - com.cadreon.creatives.dco.controller.socialmedia.PublicResourceController#getSocialMediaBuilderComments
+17:09:26.210 [main] INFO  default - /public/social-media-docs/{smDocumentId}/creative-config - GET - com.cadreon.creatives.dco.controller.socialmedia.PublicResourceController#retrieveSMCreativeConfig
+17:09:26.210 [main] INFO  default - /reports/defaultRate/{clientId} - GET - com.cadreon.creatives.dco.controller.reports.DefaultRateController#getHighDefaultRates
+17:09:26.210 [main] INFO  default - /reports/defaultRate/{clientId}/information - GET - com.cadreon.creatives.dco.controller.reports.DefaultRateController#getHighDefaultRatesInformation
+17:09:26.210 [main] INFO  default - /screenshotTool/uploadFile/adServerFile - POST - com.cadreon.creatives.dco.controller.qatool.QaToolController#uploadScreenshotToolAdServerFile
+17:09:26.210 [main] INFO  default - /shapes/basic - POST - com.cadreon.creatives.dco.controller.creativesbuilder.ResourceController#createBasicShape
+17:09:26.210 [main] INFO  default - /shapes/basic - GET - com.cadreon.creatives.dco.controller.creativesbuilder.ResourceController#retrieveBasicShapes
+17:09:26.210 [main] INFO  default - /social-media/{docId}/content/{mapId}/creatives - PUT - com.cadreon.creatives.dco.controller.creativesbuilder.CreativeSocialMediaController#updateCreative
+17:09:26.210 [main] INFO  default - /socialmedia/comments/approve/builder - POST - com.cadreon.creatives.dco.controller.creativesbuilder.comments.SocialMediaBuilderCommentController#approveAllSMBuilderCommentsByBuilderId
+17:09:26.210 [main] INFO  default - /socialmedia/comments/approve/content-map - POST - com.cadreon.creatives.dco.controller.creativesbuilder.comments.SocialMediaBuilderCommentController#approveAllSMBuilderCommentsByContentMapId
+17:09:26.210 [main] INFO  default - /socialmedia/comments/builder/{builderId} - GET - com.cadreon.creatives.dco.controller.creativesbuilder.comments.SocialMediaBuilderCommentController#getSocialMediaBuilderComments
+17:09:26.210 [main] INFO  default - /socialmedia/creativebuilder/creativesbuilderclientinfo - GET - com.cadreon.creatives.dco.controller.creativesbuilder.SocialMediaCreativeBuilderController#getCreativesBuilderClientInfo
+17:09:26.210 [main] INFO  default - /socialmedia/creativebuilder/{smDocumentId} - GET - com.cadreon.creatives.dco.controller.creativesbuilder.SocialMediaCreativeBuilderController#getSocialMediaDocument
+17:09:26.210 [main] INFO  default - /socialmedia/document - GET - com.cadreon.creatives.dco.controller.socialmedia.SocialMediaDocumentController#getSocialMediaDocuments
+17:09:26.210 [main] INFO  default - /socialmedia/document/creativesbuilder/delete-blocked - GET - com.cadreon.creatives.dco.controller.socialmedia.SocialMediaDocumentController#deleteCreativesbuilderBlocked
+17:09:26.210 [main] INFO  default - /socialmedia/document/creativesbuilder/delete-doc/{docId} - GET - com.cadreon.creatives.dco.controller.socialmedia.SocialMediaDocumentController#deleteCreativesbuilderDocData
+17:09:26.210 [main] INFO  default - /socialmedia/document/export/{socialMediaDocumentId} - GET - com.cadreon.creatives.dco.controller.socialmedia.SocialMediaDocumentController#exportSocialMediaDocument
+17:09:26.210 [main] INFO  default - /socialmedia/document/generateVideo - POST - com.cadreon.creatives.dco.controller.socialmedia.SocialMediaDocumentController#generateVideoFromHtml
+17:09:26.210 [main] INFO  default - /socialmedia/document/refreshifneeded/{socialMediaDocumentId} - POST - com.cadreon.creatives.dco.controller.socialmedia.SocialMediaDocumentController#refreshFeedIfNeeded
+17:09:26.210 [main] INFO  default - /socialmedia/document/triggerautorefresh - GET - com.cadreon.creatives.dco.controller.socialmedia.SocialMediaDocumentController#triggerAutoRefresh
+17:09:26.210 [main] INFO  default - /socialmedia/document/unblock/{socialMediaDocumentId} - POST - com.cadreon.creatives.dco.controller.socialmedia.SocialMediaDocumentController#unblockExportingSMDocument
+17:09:26.210 [main] INFO  default - /socialmedia/document/updateChecksum - POST - com.cadreon.creatives.dco.controller.socialmedia.SocialMediaDocumentController#updateChecksum
+17:09:26.210 [main] INFO  default - /socialmedia/document/{socialMediaDocumentId} - DELETE - com.cadreon.creatives.dco.controller.socialmedia.SocialMediaDocumentController#deleteSocialMediaDocument
+17:09:26.210 [main] INFO  default - /socialmedia/rules/duplicates - DELETE - com.cadreon.creatives.dco.controller.creativesbuilder.RuleSettingsController#removeDuplicates
+17:09:26.210 [main] INFO  default - /socialmedia/rules/{smBuilderId} - GET - com.cadreon.creatives.dco.controller.creativesbuilder.RuleSettingsController#getSocialMediaRuleSettings
 
 Process finished with exit code 0
