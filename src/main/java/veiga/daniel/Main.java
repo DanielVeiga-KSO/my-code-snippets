@@ -12,7 +12,9 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
@@ -30,13 +32,13 @@ public class Main {
                 readFromFile("src/main/resources/input/spring-actuator-mappings.json");
 
         JsonNode dataDogEndpointsJsonNode = objectMapper.readTree(dataDogEndpointsJsonString);
-        List<String> dataDogEndpoints = new ArrayList<>();
+        Set<String> dataDogEndpoints = new HashSet<>();
         dataDogEndpointsJsonNode.path("data").forEach(node ->
                 dataDogEndpoints.add(node.path("attributes").path("path").textValue())
         );
 
         JsonNode springActuatorMappingsJsonNode = objectMapper.readTree(springActuatorMappingsJsonString);
-        List<String> springMappingsPaths = new ArrayList<>();
+        Set<String> springMappingsPaths = new HashSet<>();
 
         springActuatorMappingsJsonNode
                 .path("contexts")
