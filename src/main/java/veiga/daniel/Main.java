@@ -11,13 +11,8 @@ import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
-import java.util.ArrayList;
-import java.util.HashSet;
-import java.util.List;
-import java.util.Set;
+import java.util.*;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
 
     private static final Logger logger = LoggerFactory.getLogger("default");
@@ -38,7 +33,7 @@ public class Main {
         );
 
         JsonNode springActuatorMappingsJsonNode = objectMapper.readTree(springActuatorMappingsJsonString);
-        Set<String> springMappingsPaths = new HashSet<>();
+        Set<String> springMappingsPaths = new LinkedHashSet<>();
 
         springActuatorMappingsJsonNode
                 .path("contexts")
@@ -57,6 +52,8 @@ public class Main {
 
         springMappingsPaths.stream()
                 .filter(springMappingPath -> !dataDogEndpoints.contains(springMappingPath))
+                .filter(springMappingPath -> !EXCLUSIONS.contains(springMappingPath))
+                .sorted()
                 .forEach(logger::info);
 
 
@@ -64,7 +61,7 @@ public class Main {
 
     private static String readFromFile(String path) {
 
-        Path filePath = Paths.get(path); // Replace with your file path
+        Path filePath = Paths.get(path);
 
         try {
             return Files.readString(filePath, StandardCharsets.UTF_8);
@@ -73,9 +70,30 @@ public class Main {
         }
     }
 
+    private static final List<String> EXCLUSIONS = List.of(
+            "/quartz",
+            "/beans",
+            "/heapdump",
+            "/quartz/{jobsOrTriggers}",
+            "/loggers/{name}",
+            "/metrics",
+            "/scheduledtasks",
+            "/health/**",
+            "/caches",
+            "/env/{toMatch}",
+            "/loggers",
+            "/configprops",
+            "/caches/{cache}",
+            "/logfile",
+            "/metrics/{requiredMetricName}",
+            "/threaddump",
+            "/mappings",
+            "/conditions",
+            "/quartz/{jobsOrTriggers}/{group}/{name}",
+            "/integrationgraph",
+            "/flyway",
+            "/configprops/{prefix}",
+            "/env",
+            "/quartz/{jobsOrTriggers}/{group}");
 
 }
-
-
-//datadog attributes.path
-//spring contexts.DCO Creatives.mappings.(((((dispatcherServlet[])))).details.requestMappingConditions.patterns[]
